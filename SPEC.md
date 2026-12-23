@@ -70,7 +70,7 @@ Every chart sources its data on the slide; figures in USD m with SGD/MYR where u
   Evidence: 24 December 2026: case-study page, Strategy card, one-page PDF and repository links opened signed out.
 - [x] Independent review signs off
   Evidence: 24 December 2026: signed off after the clean-clone run. The reviewer also fixed some faults found in review, so this is not a fully separate review.
-- [ ] After going public: About description (not starting "Synthetic" or "personal prototype") + topics, MIT licence, walkthrough video opening on a title card
-  Evidence:
+- [x] After going public: About description (not starting "Synthetic" or "personal prototype") + topics, MIT licence, walkthrough video opening on a title card
+  Evidence: 24 December 2026: description, website link, 7 topics and MIT licence in place; 85-second video with a title card in README.md.
 - [x] S1_GUIDE.md in the agreed format (steps What/Why/Result/Committed, scorecard, lessons, next), with diagrams; interview lines kept in a private file
   Evidence: docs/S1_GUIDE.md.
