@@ -8,7 +8,7 @@ The label for this work is: “Illustrative CDD on public data and a simulated t
 
 ## 2. Data and checks
 
-Public inputs include household expenditure surveys, household counts, food consumer prices, exchange rates, listed-company disclosures, retail information and regulation records. Source tabs retain identifiers, periods and bases, checked against source records and workbook figures. Peer fiscal years vary and are labelled by reporting period. Four rows marked SECONDARY in the peer file are excluded from every figure.
+Public inputs include household expenditure surveys, household counts, food consumer prices, exchange rates, listed-company disclosures, retail information and regulation records. Source tabs retain identifiers, periods and bases, checked against source records and workbook figures. Peer fiscal years vary and are labelled by reporting period. Peer figures come from company reports and stock-exchange filings; any row marked SECONDARY would be excluded from every figure, and none remains.
 
 TargetCo financials, products, retailers and weekly promotions are synthetic. They describe a simulated business, not the wider market. Financial totals are tied to the simulated profit-and-loss inputs. Promotion event counts, calculations, summaries and classes are checked. The copied workbook has 301 Checks rows, all PASS. Checks show calculations tie to inputs, not that synthetic observations represent the market.
 

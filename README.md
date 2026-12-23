@@ -37,7 +37,7 @@ Conditions and evidence: [FINDINGS.md](docs/FINDINGS.md). Slides: [deck](deck/cd
 
 ## Quickstart
 
-Needs Python and LibreOffice. In PowerShell, from the repository root:
+Needs Python 3.12 or later and LibreOffice. In PowerShell, from the repository root:
 
 ```powershell
 python -m pip install -r requirements.txt

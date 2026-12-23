@@ -22,13 +22,15 @@ Answer: **Invest / Invest with conditions / Do not invest**, with the conditions
 - target_financials.csv: 2021–2025 revenue by country × category × channel; gross margin by category 25–40%; total revenue USD 150–250m; Malaysia ≥55% of revenue; e-commerce 4–9% rising; no category growing in a straight line.
 - sku_master.csv: 24 SKUs across the 5 categories, pack sizes, list prices in SGD/MYR at realistic points, halal flag (all MY SKUs certified), unit cost.
 - retailer_master.csv: 4 retailers per country (2 hyper/super, 1 convenience, 1 e-commerce); no real retailer names.
-- promo_weekly.csv: 104 weeks (2024–2025) × SKU × retailer: units, net price, promo flag, promo depth, trade spend, display/feature flag. Rules: promo weeks 20–35% per SKU-retailer (not uniform); uplift 1.2–3.0× varying by depth and display; post-promo dip in 1–2 following weeks on ~half of events; seasonality peaks around Chinese New Year and Hari Raya, plus year-end; **45–60% of events have negative incremental ROI** (median event ROI −0.40 to +0.10; clear top quartile with median ROI ≥ +0.5) – changed 10 Nov: realistic uplift 1.15–3.0x by depth band, median 1.5–1.9x; panel trade spend = promo discounts + display fees only (TargetCo total trade spend also covers listing fees, rebates and everyday support, so the two are not matched); some cannibalisation within category; no promo overlapping on the same SKU-retailer week; trade spend consistent with depth × units.
-- One table per file; files include row counts; a new chat per prompt; paste corrected upstream CSVs where IDs link.
+- promo_weekly.csv: 104 weeks (2024–2025) × SKU × retailer: units, net price, promo flag, promo depth, trade spend, display/feature flag. Rules: promo weeks 20–35% per SKU-retailer (not uniform); uplift 1.2–3.0× varying by depth and display; post-promo dip in 1–2 following weeks on ~half of events; seasonality peaks around Chinese New Year and Hari Raya, plus year-end; **45–60% of events have negative incremental ROI** (median event ROI −0.40 to +0.10; clear top quartile with median ROI ≥ +0.5): realistic uplift 1.15–3.0x by depth band, median 1.5–1.9x; panel trade spend = promo discounts + display fees only (TargetCo total trade spend also covers listing fees, rebates and everyday support, so the two are not matched); some cannibalisation within category; no promo overlapping on the same SKU-retailer week; trade spend consistent with depth × units.
+- One table per file; files include row counts, and IDs link across files.
 - The validation script checks structure; realism is reviewed on the linked files.
 
 ## 4. Excel model tabs (D3)
 
 README · Sources (all public rows, linked by ID) · Assumptions (every non-sourced input, blue, with rationale) · Sizing_TopDown (households × food spend × packaged share × category split, per country, per year) · Sizing_BottomUp (peer revenues in scope ÷ estimated peer share, cross-check) · Reconciliation (top-down vs bottom-up; gate ±15%, else explain on the tab) · Forecast (low/base/high CAGR drivers: volume, price/mix, channel shift) · Segments (category × channel × country, profit pool using peer margins) · Peers (benchmark table; growth, margins, mix; all from Sources) · Target (TargetCo financials, implied share, growth vs market) · RightToWin (scorecard: brand, distribution, cost position, halal, e-commerce readiness, portfolio fit – scores with evidence column) · Promo_Summary (reads outputs/promo_summary.csv) · Value_Bridge · Risks (red flags with likelihood/impact) · Checks (all PASS/FAIL).
+
+As built: no public peer market shares exist, so an estimated share would have been circular. Sizing_BottomUp was replaced by a peer-coverage plausibility check on Reconciliation, and the ±15% gate is recorded as untestable. There is no market split by channel because no public Malaysian split was found.
 
 Formula rules: no hard-coded numbers in formula cells; every input on Assumptions or Sources; units in headers; checks tab must recompute key totals independently (not reference the same cell).
 
@@ -48,20 +50,20 @@ Every chart sources its data on the slide; figures in USD m with SGD/MYR where u
 
 ## 9. Definition of done
 
-- [ ] Public docs and code firm-neutral and schedule-free: no target-firm names, requisition numbers, JD quotes, interview lines or personal schedule; listed-company names only with public-filing citations
-  Evidence:
-- [ ] Labelled as illustrative CDD on public data + simulated target + synthetic sales data; not investment advice; no primary interviews
-  Evidence:
-- [ ] Every public figure traceable to a Sources row with URL; no paywalled figures
-  Evidence:
-- [ ] Reconciliation within ±15% or explained; all Checks PASS; 3 hand-traces match
-  Evidence:
+- [x] Public docs and code firm-neutral and schedule-free: no target-firm names, requisition numbers, JD quotes, interview lines or personal schedule; listed-company names only with public-filing citations
+  Evidence: word scan of every commit and of the text inside the deck, one-pager and workbook: no hits; listed companies cited to reports and filings.
+- [x] Labelled as illustrative CDD on public data + simulated target + synthetic sales data; not investment advice; no primary interviews
+  Evidence: README, deck cover, one-pager and case-study page.
+- [x] Every public figure traceable to a Sources row with URL; no paywalled figures
+  Evidence: source links in data/public; 88 macro rows matched by scripts/fetch_public.py, 5 more by hand; last open peer, retail and halal rows checked 24 December 2026. Hup Seng, and Apollo 2025, rest on copies of unaudited exchange filings.
+- [x] Reconciliation within ±15% or explained; all Checks PASS; 3 hand-traces match
+  Evidence: ±15% is untestable without public peer shares; peer coverage is reported instead. 301 of 301 checks pass; three hand-traces, no mismatch reported.
 - [ ] Clean clone from GitHub into a fresh venv: install, all tests pass, README quickstart runs
   Evidence:
-- [ ] All-commit scan clean (firm/application terms, NDA client names, contact details, old handle, secrets); `git log --all --oneline -- .env` empty
-  Evidence:
-- [ ] Tracked files checked for strays (.db, .zip, .xlsx temp files, .venv, generated outputs not meant for git)
-  Evidence:
+- [x] All-commit scan clean (firm/application terms, NDA client names, contact details, old handle, secrets); `git log --all --oneline -- .env` empty
+  Evidence: private-term, contact-detail and key scan of every commit: no hits; .env history empty.
+- [x] Tracked files checked for strays (.db, .zip, .xlsx temp files, .venv, generated outputs not meant for git)
+  Evidence: tracked-file list read; the workbook, deck and promotion outputs are intended.
 - [ ] Case-study page: favicon test, absolute-link test, layout test pass; local check at full width / ~1024 / 390 px done; figures on the page match FINDINGS.md
   Evidence:
 - [ ] Portfolio card live with absolute links; Pages URL and card checked live after push
@@ -70,5 +72,5 @@ Every chart sources its data on the slide; figures in USD m with SGD/MYR where u
   Evidence:
 - [ ] After going public: About description (not starting "Synthetic" or "personal prototype") + topics, MIT licence, walkthrough video opening on a title card
   Evidence:
-- [ ] S1_GUIDE.md in the agreed format (steps What/Why/Result/Committed, scorecard, lessons, next), with diagrams; interview lines kept in a private file
-  Evidence:
+- [x] S1_GUIDE.md in the agreed format (steps What/Why/Result/Committed, scorecard, lessons, next), with diagrams; interview lines kept in a private file
+  Evidence: docs/S1_GUIDE.md.

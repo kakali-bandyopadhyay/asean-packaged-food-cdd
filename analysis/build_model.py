@@ -250,9 +250,9 @@ def build_model(output_path: Path | str | None = None) -> Path:
     pidx = {c:i+1 for i,c in enumerate(peer_columns)}
     peer_company_specs = [
         ("Nestlé Malaysia", "PEER-001", 2021, 2025), ("Dutch Lady", "PEER-002", 2022, 2025),
-        ("Hup Seng", "PEER-003", 2024, 2025), ("Kawan", "PEER-004", 2021, 2025),
+        ("Hup Seng", "PEER-003", 2021, 2025), ("Kawan", "PEER-004", 2021, 2025),
         ("Delfi", "PEER-005", 2021, 2025), ("Oriental Food", "PEER-006", 2022, 2026),
-        ("Apollo", "PEER-007", 2021, 2024), ("Farm Fresh", "PEER-008", 2021, 2025)]
+        ("Apollo", "PEER-007", 2021, 2025), ("Farm Fresh", "PEER-008", 2021, 2025)]
     peer_data = peers.copy()
     peer_data = peer_data[~peer_data["notes"].astype(str).str.startswith("SECONDARY")]
     def peer_measure(pid, metric, year):
@@ -296,7 +296,7 @@ def build_model(output_path: Path | str | None = None) -> Path:
         gm_year_label=gm_year if gm_formula else "not disclosed"
         op_year_label=op_year if op_formula else "not disclosed"
         eb_year_label={"Delfi":2025,"Oriental Food":2026,"Farm Fresh":2025}.get(name,"not disclosed") if eb_formula else "not disclosed"
-        note="Hup Seng has one year of growth only" if name=="Hup Seng" else ""
+        note=""
         peer_tab.append([name,yearend,first,last,currency,revenue_formula or "not disclosed",growth_formula or "not disclosed",gm_formula or "not disclosed",gm_year_label,op_formula or "not disclosed",op_year_label,eb_formula or "not disclosed",eb_year_label,domestic,{"Nestlé Malaysia":"2024","Kawan":"2025","Oriental Food":"year to Mar 2026","Apollo":"year to Apr 2024"}.get(name,domestic_year),note])
 
     # Segment gross-profit pools, manufacturer-level using market × (1-trade) × peer margin.
@@ -703,7 +703,7 @@ def build_model(output_path: Path | str | None = None) -> Path:
         name=peer_tab.cell(rr,1).value
         if name in domestic_expected: add_p3_check(f"Domestic share {name}",f"=Peers!N{rr}",domestic_expected[name])
     # Public peer table figures and disclosed margins are formula checks against source links.
-    peer_expected={"Nestlé Malaysia":(.0466,None,None,None),"Dutch Lady":(.0386,.2969,.1031,None),"Hup Seng":(-.0017,None,None,None),"Kawan":(.0011,None,None,None),"Delfi":(.0541,.2655,None,.1184),"Oriental Food":(.127,.1777,None,.0978),"Apollo":(.1027,None,None,None),"Farm Fresh":(.1893,.3213,None,.194)}
+    peer_expected={"Nestlé Malaysia":(.0466,None,None,None),"Dutch Lady":(.0386,.2969,.1031,None),"Hup Seng":(.0747,None,None,None),"Kawan":(.0011,None,None,None),"Delfi":(.0541,.2655,None,.1184),"Oriental Food":(.127,.1777,None,.0978),"Apollo":(.1189,None,None,None),"Farm Fresh":(.1893,.3213,None,.194)}
     for rr in range(2,peer_tab.max_row+1):
         name=peer_tab.cell(rr,1).value
         if name not in peer_expected: continue
