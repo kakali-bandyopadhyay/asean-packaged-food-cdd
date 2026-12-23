@@ -1,0 +1,25 @@
+sku_id,product_line,category,country,pack_size_g,pack_type,list_price,currency,unit_cost,gross_margin_pct,halal_certified,launch_year,notes
+SKU-MY-01,UHT milk full cream 1L,dairy,MY,1000,carton,4.30,MYR,3.18,26.0,TRUE,2015,synthetic
+SKU-MY-02,UHT milk chocolate 1L,dairy,MY,1000,carton,4.70,MYR,3.43,27.0,TRUE,2017,synthetic
+SKU-MY-03,Cultured milk drink plain 700ml,dairy,MY,700,bottle,4.50,MYR,3.24,28.0,TRUE,2013,synthetic
+SKU-MY-04,Potato chips original 60g,snacks_confectionery,MY,60,pouch,1.90,MYR,1.12,41.1,TRUE,2019,synthetic
+SKU-MY-05,Potato chips original 150g,snacks_confectionery,MY,150,pouch,3.90,MYR,2.26,42.1,TRUE,2019,synthetic
+SKU-MY-06,Chocolate wafer bar 35g,snacks_confectionery,MY,35,wrapper,1.30,MYR,0.74,43.1,TRUE,2021,synthetic
+SKU-MY-07,Salted peanuts 150g,snacks_confectionery,MY,150,pouch,5.20,MYR,3.07,41.0,TRUE,2014,synthetic
+SKU-MY-08,Instant noodles curry 5-pack,noodles_convenience,MY,375,multipack,6.50,MYR,4.35,33.1,TRUE,2012,synthetic
+SKU-MY-09,Instant noodles chicken 5-pack,noodles_convenience,MY,375,multipack,6.20,MYR,4.22,31.9,TRUE,2016,synthetic
+SKU-MY-10,Instant noodles tom yum 5-pack,noodles_convenience,MY,375,multipack,6.80,MYR,4.49,34.0,TRUE,2022,synthetic
+SKU-MY-11,Chilli sauce 340g,sauces_condiments,MY,340,glass_bottle,5.50,MYR,3.35,39.1,TRUE,2013,synthetic
+SKU-MY-12,Soy sauce 340g,sauces_condiments,MY,340,glass_bottle,4.80,MYR,2.98,37.9,TRUE,2018,synthetic
+SKU-MY-13,Corn flakes breakfast cereal 300g,bakery_breakfast,MY,300,box,5.90,MYR,4.01,32.0,TRUE,2015,synthetic
+SKU-MY-14,White sandwich bread 400g,bakery_breakfast,MY,400,bag,3.20,MYR,2.24,30.0,TRUE,2020,synthetic
+SKU-SG-01,UHT milk full cream 1L,dairy,SG,1000,carton,3.20,SGD,2.37,25.9,TRUE,2016,synthetic
+SKU-SG-02,UHT milk chocolate 1L,dairy,SG,1000,carton,3.50,SGD,2.55,27.1,TRUE,2019,synthetic
+SKU-SG-03,Potato chips original 60g,snacks_confectionery,SG,60,pouch,2.20,SGD,1.28,41.8,TRUE,2021,synthetic
+SKU-SG-04,Chocolate bar milk 90g,snacks_confectionery,SG,90,wrapper,4.90,SGD,2.79,43.1,FALSE,2023,synthetic
+SKU-SG-05,Instant noodles curry 5-pack,noodles_convenience,SG,375,multipack,4.20,SGD,2.81,33.1,TRUE,2014,synthetic
+SKU-SG-06,Instant noodles chicken 5-pack,noodles_convenience,SG,375,multipack,3.90,SGD,2.65,32.1,FALSE,2020,synthetic
+SKU-SG-07,Chilli sauce 340g,sauces_condiments,SG,340,glass_bottle,3.80,SGD,2.32,38.9,TRUE,2015,synthetic
+SKU-SG-08,Chilli sauce 725g,sauces_condiments,SG,725,glass_bottle,7.20,SGD,4.32,40.0,TRUE,2018,synthetic
+SKU-SG-09,Corn flakes breakfast cereal 300g,bakery_breakfast,SG,300,box,4.60,SGD,3.17,31.1,TRUE,2017,synthetic
+SKU-SG-10,White sandwich bread 400g,bakery_breakfast,SG,400,bag,2.60,SGD,1.85,28.8,TRUE,2022,synthetic

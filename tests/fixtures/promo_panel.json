@@ -1,0 +1,43 @@
+{
+  "skus": [
+    {"sku_id": "A", "category": "dairy", "unit_cost": "3"},
+    {"sku_id": "B", "category": "dairy", "unit_cost": "5"},
+    {"sku_id": "C", "category": "dairy", "unit_cost": "2"}
+  ],
+  "retailers": [
+    {"retailer_id": "R1", "channel": "modern_trade"}
+  ],
+  "e2": {
+    "weekly": [
+      {"week_start":"2024-01-01","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"5","units":"200","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-08","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"4","units":"300","promo_flag":"1","promo_event_id":"E2","promo_depth_pct":"20","trade_spend_local":"310"},
+      {"week_start":"2024-01-15","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"4","units":"320","promo_flag":"1","promo_event_id":"E2","promo_depth_pct":"20","trade_spend_local":"370"},
+      {"week_start":"2024-01-22","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"5","units":"170","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-29","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"5","units":"200","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-01","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"50","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-08","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"46","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-15","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"47","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-22","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"53","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-29","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"54","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"}
+    ]
+  },
+  "overlap": {
+    "weekly": [
+      {"week_start":"2024-01-01","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"5","units":"200","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-08","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"4","units":"300","promo_flag":"1","promo_event_id":"E2","promo_depth_pct":"20","trade_spend_local":"310"},
+      {"week_start":"2024-01-15","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"4","units":"320","promo_flag":"1","promo_event_id":"E2","promo_depth_pct":"20","trade_spend_local":"370"},
+      {"week_start":"2024-01-22","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"5","units":"170","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-29","sku_id":"A","retailer_id":"R1","country":"MY","base_price":"5","net_price":"5","units":"200","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-01","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"50","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-08","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"46","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-15","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"47","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-22","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"53","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-29","sku_id":"B","retailer_id":"R1","country":"MY","base_price":"8","net_price":"8","units":"54","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-01","sku_id":"C","retailer_id":"R1","country":"MY","base_price":"6","net_price":"6","units":"100","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-08","sku_id":"C","retailer_id":"R1","country":"MY","base_price":"6","net_price":"5","units":"150","promo_flag":"1","promo_event_id":"E4","promo_depth_pct":"17","trade_spend_local":"100"},
+      {"week_start":"2024-01-15","sku_id":"C","retailer_id":"R1","country":"MY","base_price":"6","net_price":"6","units":"100","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-22","sku_id":"C","retailer_id":"R1","country":"MY","base_price":"6","net_price":"6","units":"100","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"},
+      {"week_start":"2024-01-29","sku_id":"C","retailer_id":"R1","country":"MY","base_price":"6","net_price":"6","units":"100","promo_flag":"0","promo_event_id":"","promo_depth_pct":"0","trade_spend_local":"0"}
+    ]
+  }
+}

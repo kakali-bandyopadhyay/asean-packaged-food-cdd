@@ -1,0 +1,9 @@
+retailer_id,retailer_name,country,channel,store_count,notes
+R-MY-01,MY Hyper A,MY,modern_trade,85,synthetic
+R-MY-02,MY Super B,MY,modern_trade,42,synthetic
+R-MY-03,MY Convenience A,MY,convenience,650,synthetic
+R-MY-04,MY Online A,MY,ecommerce,0,synthetic
+R-SG-01,SG Hyper A,SG,modern_trade,28,synthetic
+R-SG-02,SG Super B,SG,modern_trade,57,synthetic
+R-SG-03,SG Convenience A,SG,convenience,210,synthetic
+R-SG-04,SG Online A,SG,ecommerce,0,synthetic

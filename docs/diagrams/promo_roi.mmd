@@ -1,0 +1,9 @@
+%%{init: {"theme":"base", "themeVariables":{"fontFamily":"Arial"}}}%%
+flowchart LR
+    A[Promotion weeks and baseline] --> B[Incremental gross profit]
+    C[Two-week post-event sales] --> D[Dip gross profit]
+    E[Other category SKUs] --> F[Cannibalised gross profit]
+    B --> G[ROI]
+    D --> G
+    F --> G
+    H[Trade spend] --> G

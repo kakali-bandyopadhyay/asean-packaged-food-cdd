@@ -1,0 +1,339 @@
+[
+  {
+    "series_id": "wb_SG_sp.pop.totl",
+    "dataset": "SP.POP.TOTL",
+    "metric": "population",
+    "country": "SG",
+    "method": "worldbank_api",
+    "endpoint": "https://api.worldbank.org/v2/country/SGP/indicator/SP.POP.TOTL",
+    "params": {
+      "format": "json",
+      "date": "2021:2025",
+      "per_page": "100"
+    },
+    "unit": "persons",
+    "currency": "",
+    "source_name": "World Bank API v2",
+    "notes": "",
+    "status": "ready",
+    "label_fields": [],
+    "rows": {
+      "": "wb_SG_sp.pop.totl"
+    },
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "series_id": "wb_SG_ny.gdp.pcap.cd",
+    "dataset": "NY.GDP.PCAP.CD",
+    "metric": "gdp_per_capita",
+    "country": "SG",
+    "method": "worldbank_api",
+    "endpoint": "https://api.worldbank.org/v2/country/SGP/indicator/NY.GDP.PCAP.CD",
+    "params": {
+      "format": "json",
+      "date": "2021:2025",
+      "per_page": "100"
+    },
+    "unit": "current US$",
+    "currency": "USD",
+    "source_name": "World Bank API v2",
+    "notes": "",
+    "status": "ready",
+    "label_fields": [],
+    "rows": {
+      "": "wb_SG_ny.gdp.pcap.cd"
+    },
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "series_id": "wb_SG_pa.nus.fcrf",
+    "dataset": "PA.NUS.FCRF",
+    "metric": "official_exchange_rate",
+    "country": "SG",
+    "method": "worldbank_api",
+    "endpoint": "https://api.worldbank.org/v2/country/SGP/indicator/PA.NUS.FCRF",
+    "params": {
+      "format": "json",
+      "date": "2021:2025",
+      "per_page": "100"
+    },
+    "unit": "LCU per USD",
+    "currency": "",
+    "source_name": "World Bank API v2",
+    "notes": "",
+    "status": "ready",
+    "label_fields": [],
+    "rows": {
+      "": "wb_SG_pa.nus.fcrf"
+    },
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "series_id": "wb_MY_sp.pop.totl",
+    "dataset": "SP.POP.TOTL",
+    "metric": "population",
+    "country": "MY",
+    "method": "worldbank_api",
+    "endpoint": "https://api.worldbank.org/v2/country/MYS/indicator/SP.POP.TOTL",
+    "params": {
+      "format": "json",
+      "date": "2021:2025",
+      "per_page": "100"
+    },
+    "unit": "persons",
+    "currency": "",
+    "source_name": "World Bank API v2",
+    "notes": "",
+    "status": "ready",
+    "label_fields": [],
+    "rows": {
+      "": "wb_MY_sp.pop.totl"
+    },
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "series_id": "wb_MY_ny.gdp.pcap.cd",
+    "dataset": "NY.GDP.PCAP.CD",
+    "metric": "gdp_per_capita",
+    "country": "MY",
+    "method": "worldbank_api",
+    "endpoint": "https://api.worldbank.org/v2/country/MYS/indicator/NY.GDP.PCAP.CD",
+    "params": {
+      "format": "json",
+      "date": "2021:2025",
+      "per_page": "100"
+    },
+    "unit": "current US$",
+    "currency": "USD",
+    "source_name": "World Bank API v2",
+    "notes": "",
+    "status": "ready",
+    "label_fields": [],
+    "rows": {
+      "": "wb_MY_ny.gdp.pcap.cd"
+    },
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "series_id": "wb_MY_pa.nus.fcrf",
+    "dataset": "PA.NUS.FCRF",
+    "metric": "official_exchange_rate",
+    "country": "MY",
+    "method": "worldbank_api",
+    "endpoint": "https://api.worldbank.org/v2/country/MYS/indicator/PA.NUS.FCRF",
+    "params": {
+      "format": "json",
+      "date": "2021:2025",
+      "per_page": "100"
+    },
+    "unit": "LCU per USD",
+    "currency": "",
+    "source_name": "World Bank API v2",
+    "notes": "",
+    "status": "ready",
+    "label_fields": [],
+    "rows": {
+      "": "wb_MY_pa.nus.fcrf"
+    },
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "series_id": "sg_food_expenditure",
+    "dataset": "d_7a24e1f85969c45ad68a89f7acf4e7a8",
+    "metric": "household_food_expenditure",
+    "country": "SG",
+    "method": "datagovsg_datastore",
+    "endpoint": "https://data.gov.sg/api/action/datastore_search",
+    "params": {
+      "resource_id": "d_7a24e1f85969c45ad68a89f7acf4e7a8",
+      "limit": 1000
+    },
+    "unit": "SGD per household per month",
+    "currency": "SGD",
+    "source_name": "data.gov.sg",
+    "notes": "HES dataset; retain food and non-alcoholic beverages / TOTAL rows as applicable.",
+    "status": "ready",
+    "label_fields": [
+      "DataSeries",
+      "Dollar"
+    ],
+    "years": [
+      2018,
+      2023
+    ],
+    "prefix": "sg_hes_"
+  },
+  {
+    "series_id": "my_cpi_food",
+    "dataset": "cpi_annual",
+    "metric": "food_cpi",
+    "country": "MY",
+    "method": "opendosm_api",
+    "endpoint": "https://api.data.gov.my/data-catalogue",
+    "params": {
+      "id": "cpi_annual",
+      "filter": "01@division"
+    },
+    "unit": "index points",
+    "currency": "",
+    "source_name": "OpenDOSM / data.gov.my",
+    "notes": "Annual food and non-alcoholic beverages CPI, division 01.",
+    "status": "ready",
+    "label_fields": [
+      "division"
+    ],
+    "rows": {
+      "01": "my_cpi_food_beverages"
+    },
+    "years": [
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "series_id": "sg_hes_2023_detailed",
+    "dataset": "d_effc7e46e5f2bbdd1d3b4c5cfe261d3b",
+    "metric": "household_food_expenditure",
+    "country": "SG",
+    "method": "datagovsg_datastore",
+    "endpoint": "https://data.gov.sg/api/action/datastore_search",
+    "params": {
+      "resource_id": "d_effc7e46e5f2bbdd1d3b4c5cfe261d3b",
+      "limit": 1000
+    },
+    "unit": "SGD per household per month",
+    "currency": "SGD",
+    "source_name": "data.gov.sg",
+    "notes": "Singapore HES 2023 detailed survey items.",
+    "status": "ready",
+    "label_fields": [
+      "DataSeries",
+      "Dollar"
+    ],
+    "years": [
+      2023
+    ],
+    "prefix": "sg_hes_d_"
+  },
+  {
+    "series_id": "sg_cpi_food",
+    "dataset": "",
+    "metric": "sg_cpi_food",
+    "country": "SG",
+    "method": "singstat_tablebuilder",
+    "endpoint": "",
+    "params": {},
+    "unit": "",
+    "currency": "",
+    "source_name": "",
+    "notes": "Supply the SingStat Table Builder table id for annual food CPI.",
+    "status": "TO_FIND",
+    "label_fields": [],
+    "rows": {
+      "": "sg_cpi_food"
+    },
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "series_id": "sg_resident_households",
+    "dataset": "d_edf8bb4773c25dd16b8b6875fd0b52da",
+    "metric": "households",
+    "country": "SG",
+    "method": "datagovsg_datastore",
+    "endpoint": "https://data.gov.sg/api/action/datastore_search",
+    "params": {
+      "resource_id": "d_edf8bb4773c25dd16b8b6875fd0b52da",
+      "limit": 1000
+    },
+    "unit": "resident households",
+    "currency": "",
+    "source_name": "data.gov.sg",
+    "notes": "Singapore resident households.",
+    "status": "ready",
+    "label_fields": [
+      "DataSeries",
+      "Dollar"
+    ],
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "prefix": "sg_"
+  },
+  {
+    "series_id": "my_households",
+    "dataset": "hh_profile",
+    "metric": "households",
+    "country": "MY",
+    "method": "opendosm_api",
+    "endpoint": "https://api.data.gov.my/data-catalogue",
+    "params": {
+      "id": "hh_profile"
+    },
+    "unit": "households",
+    "currency": "",
+    "source_name": "OpenDOSM / data.gov.my",
+    "notes": "Annual Malaysia household count series.",
+    "status": "ready",
+    "label_fields": [],
+    "rows": {
+      "": "my_households_midyear"
+    },
+    "years": [
+      2019,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  }
+]
