@@ -54,7 +54,7 @@ Net annual plan uplift
 - Typed values inside the value plan were replaced with linked values from source tabs.
 - A risk chart showed the low case of the plan as a gain when it is a loss. The chart now keeps the sign, and a test checks it.
 
-Code was written by an AI coding assistant from the author’s briefs and checked by separate recalculation.
+The author directed and reviewed the work, made the investment decision, checked source figures against official publications and traced key results by hand. Code, briefs and a separate recalculation were produced with AI assistants under her direction.
 
 ## Scorecard
 
