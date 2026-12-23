@@ -6,6 +6,10 @@ Is this packaged-food market attractive, can TargetCo win, and what is its impro
 
 **Answer: invest with conditions, at no premium.** The market is large and growing, but TargetCo is losing share and the improvement plan is small.
 
+https://github.com/user-attachments/assets/e876ba7a-f4c9-4fd9-a693-ff90fb67d0aa
+
+**Open the outputs:** [Deck, 12 slides](deck/cdd_deck.pptx) · [One-page summary](deck/cdd_one_pager.pdf) · [Excel model](model/cdd_model.xlsx) · [Case study](https://kakali-bandyopadhyay.github.io/case-studies/asean-packaged-food-cdd.html)
+
 ## Approach
 
 Market size comes from household food spending in Singapore and Malaysia, tested against the sales of listed companies. TargetCo is simulated: its accounts, products and 2,103 promotions are synthetic. Each promotion's return is measured, weak and strong promotion types are picked on 2024 and tested on 2025, and the result feeds a low, base and high value plan and a risk register.
