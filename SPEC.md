@@ -41,7 +41,7 @@ Formula rules: no hard-coded numbers in formula cells; every input on Assumption
 - Value_Bridge: entry EBITDA → lever uplifts → run-rate EBITDA; illustrative value at a stated multiple range (assumption, labelled).
 - Tests: a hand-calc fixture (3 events) with exact expected ROI; no-overlap check; dip and cannibalisation never double-counted; summary totals = recomputation.
 
-## 6. Deck (D5) – 10 slides, answer-first titles
+## 6. Deck (D5) – cover, problem statement, then 10 slides with answer-first titles
 
 1. Executive summary + investment view and conditions · 2. Market size and growth SG + MY (top-down vs bottom-up) · 3. Where the profit pools are (category × channel) · 4. Demand drivers and regulation · 5. Competitive landscape (peer benchmark) · 6. TargetCo position and right-to-win · 7. Trade-promotion effectiveness (ROI distribution, keep/fix/stop) · 8. Value-creation bridge (low/base/high) · 9. Risks and red flags · 10. Method, sources and limits (incl. "no primary interviews").
 Every chart sources its data on the slide; figures in USD m with SGD/MYR where useful; rounding footnote.

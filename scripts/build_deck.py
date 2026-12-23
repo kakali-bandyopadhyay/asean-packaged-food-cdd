@@ -40,6 +40,10 @@ TITLES = [
     "How this was built, and what it cannot tell you",
 ]
 
+QUESTION_TITLE = "The question: is TargetCo worth buying, and at what price?"
+# Section label shown above each title, in slide order after the cover.
+SECTIONS = ["The question", "The answer", "Market", "Market", "Market", "Market", "TargetCo", "TargetCo", "Value and risk", "Value and risk", "Method and limits"]
+
 class Deck:
     def __init__(self, wb, out):
         self.wb = wb
@@ -57,8 +61,10 @@ class Deck:
     def rows(self, sheet):
         return list(self.wb[sheet].iter_rows(values_only=True))
 
-    def slide(self, title, n, source=SOURCE_LINE, notes=""):
+    def slide(self, title, _order, source=SOURCE_LINE, notes=""):
         s = self.prs.slides.add_slide(self.blank)
+        n = len(self.prs.slides)  # page number follows slide order; the cover is page 1
+        self.text(s, .55, .1, 6, .24, SECTIONS[n-2], 12, TEAL, True, margin=0)
         box = s.shapes.add_textbox(Inches(.52), Inches(.28), Inches(12.25), Inches(.8))
         tf = box.text_frame; tf.clear(); tf.word_wrap = True
         p = tf.paragraphs[0]; p.text = title; p.font.name = "Calibri"; p.font.size = Pt(27); p.font.bold = True; p.font.color.rgb = RGBColor.from_string(NAVY)
@@ -130,10 +136,32 @@ class Deck:
         return shp
 
     def build(self):
-        self.s1();self.s2();self.s3();self.s4();self.s5();self.s6();self.s7();self.s8();self.s9();self.s10()
+        self.cover();self.question();self.s1();self.s2();self.s3();self.s4();self.s5();self.s6();self.s7();self.s8();self.s9();self.s10()
         self.describe(self.prs,'Commercial due diligence: Singapore and Malaysia packaged food')
         self.prs.save(self.out/'cdd_deck.pptx')
         self.one_pager()
+
+    def cover(self):
+        s=self.prs.slides.add_slide(self.blank)
+        s.background.fill.solid(); s.background.fill.fore_color.rgb=RGBColor.from_string(NAVY)
+        self.text(s,.9,1.0,11.5,.45,"COMMERCIAL DUE DILIGENCE",16,"9FD8D8",True)
+        self.text(s,.9,1.75,11.5,1.9,"Should an investor buy TargetCo?",44,WHITE,True)
+        self.text(s,.9,2.95,11.5,1.0,"A packaged-food company selling in Singapore and Malaysia: market, competitive position, improvement plan and risks",22,WHITE)
+        self.text(s,.9,4.75,11.5,.7,"Kakali Bandyopadhyay\nDecember 2026",18,WHITE,True)
+        self.text(s,.9,6.2,11.5,.7,"Illustrative case study. The market data is public; TargetCo is a simulated company and its sales data is synthetic. No primary interviews were conducted. Not investment advice.",14,"C9D6E2")
+        s.notes_slide.notes_text_frame.text="Cover. This is an illustrative commercial due diligence. The market figures come from public sources. TargetCo does not exist: its accounts, products and promotions are simulated so that the method can be shown end to end."
+
+    def question(self):
+        top=self.rows('Target'); revenue=next(r[6] for r in top if r[0]=='USD total' and r[2]==2025)
+        s=self.slide(QUESTION_TITLE,0,"Source: Target. TargetCo figures synthetic.","Problem statement. An investor must decide whether to buy TargetCo and what to pay. Sales are growing, but that alone does not show whether the company is winning. The three questions set the order of the deck. Source tab: Target.")
+        self.text(s,.65,1.2,5.9,.4,"The situation",18,NAVY,True)
+        self.text(s,.65,1.62,5.8,1.75,f"An investor is considering TargetCo, a packaged-food company with USD {revenue:.0f}m of sales (synthetic) in Singapore and Malaysia. It sells dairy, snacks, noodles, sauces and bakery products through shops and online.",15)
+        self.text(s,.65,3.4,5.9,.4,"The problem",18,NAVY,True)
+        self.text(s,.65,3.82,5.8,1.75,"Sales are rising, but so is the market. The seller will expect to be paid for growth and for an improvement plan. The investor needs to know whether TargetCo is winning, and how much of that plan is real.",15)
+        self.text(s,6.95,1.2,5.8,.4,"Three questions, and where they are answered",18,NAVY,True)
+        rows=[["Question","Slides"],["The answer in one page","3"],["1. Is the market attractive?","4 to 7"],["2. Is TargetCo winning in it?","8 to 9"],["3. What is the improvement plan worth, and what could go wrong?","10 to 11"],["How it was built, and its limits","12"]]
+        self.table(s,6.95,1.7,5.75,3.6,rows,[.78,.22],15)
+        self.text(s,.65,5.75,12.05,1.0,"Terms used: MY Malaysia, SG Singapore. EBITDA: yearly profit before interest, tax, depreciation and amortisation. Implied share: TargetCo sales as a share of the estimated market. Nutri-Grade: Singapore's nutrition label.",14,GREY,fill=PALE)
 
     def s1(self):
         regulatory=next(r for r in self.rows('Sources_Other') if r[0]=='REG-008'); deadline=f"mid-{str(regulatory[5])[:4]}"
@@ -188,7 +216,7 @@ class Deck:
         target=self.rows('Target'); exposure=next(r[3] for r in target if r[0]=='REG-008 exposure')
         self.text(s,.65,1.35,5.3,.4,"Demand context",18,NAVY,True)
         top=self.rows('Sizing_TopDown'); source=self.rows('Sources')
-        demand=[['Country','Households CAGR','Food CPI CAGR']]
+        demand=[['Country','Households, growth a year','Food prices, growth a year']]
         for country in ('MY','SG'):
             household={year:next(r[4] for r in top[1:] if r[0]==country and r[1]==year) for year in (2021,2025)}
             cpi={year:next(r[4] for r in source[1:] if r[1]=='food_cpi' and r[2]==country and r[3]==year) for year in (2021,2025)}
@@ -317,7 +345,7 @@ class Deck:
             if inreg and r[0]: regs.append(r)
         def score(v): return {'High':3,'Medium':2,'Low':1}.get(v,0)
         ranked=sorted(regs,key=lambda r:-(score(r[3])*score(r[4])))[:5]
-        data=[['Risk','L×I','Diligence request']]+[[str(r[0]),f"{score(r[3])}×{score(r[4])}",str(r[5])] for r in ranked]
+        data=[['Risk (scored likelihood × impact, 1 to 3)','Score','What to ask for']]+[[str(r[0]),f"{score(r[3])}×{score(r[4])}",str(r[5])] for r in ranked]
         self.table(s,7.2,1.28,5.55,5.35,data,[.42,.12,.46],14)
 
     def s10(self):

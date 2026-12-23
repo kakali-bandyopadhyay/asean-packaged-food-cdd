@@ -30,7 +30,7 @@ Conditions and evidence: [FINDINGS.md](docs/FINDINGS.md). Slides: [deck](deck/cd
 | `analysis` | Promotion returns and the workbook builder |
 | `model` | `cdd_model.xlsx`, with live formulas and 301 checks |
 | `outputs` | Promotion results and chart |
-| `deck` | Ten slides and a one-page summary |
+| `deck` | Twelve slides (cover, question, answer, evidence, method) and a one-page summary |
 | `scripts` | Data generators, source check and deck builder |
 | `docs` | Findings, method, case study and build guide |
 | `tests` | Data, calculation, workbook, deck and repository tests |
