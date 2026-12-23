@@ -26,7 +26,7 @@ The briefs called for a reproducible commercial due diligence model using public
 | Model spend reallocation and price-pack changes | Estimate a bounded improvement plan | Low, base and high EBITDA and value outcomes | `eec60d6` |
 | Recalculate and run checks | Verify cached workbook values and outputs | 301 Checks rows pass in the supplied workbook | `eec60d6` |
 | Add cover, question slide and section labels | Let a reader follow the deck without the workbook | 12 slides | `03d7fcb` |
-| Recheck source rows before publishing | Replace figures that rested on aggregators or press reports | Four peer rows now rest on exchange filings; Malaysian retail totals and both halal rows checked at source; peer growth for two companies extended to 2025 | release commit |
+| Recheck source rows before publishing | Replace figures that rested on aggregators or press reports | Four peer rows now rest on exchange filings; Malaysian retail totals and both halal rows checked at source; peer growth for two companies extended to 2025 | `a16ea5b` |
 
 ## Diagrams
 

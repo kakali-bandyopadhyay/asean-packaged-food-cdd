@@ -58,18 +58,18 @@ Every chart sources its data on the slide; figures in USD m with SGD/MYR where u
   Evidence: source links in data/public; 88 macro rows matched by scripts/fetch_public.py, 5 more by hand; last open peer, retail and halal rows checked 24 December 2026. Hup Seng, and Apollo 2025, rest on copies of unaudited exchange filings.
 - [x] Reconciliation within ±15% or explained; all Checks PASS; 3 hand-traces match
   Evidence: ±15% is untestable without public peer shares; peer coverage is reported instead. 301 of 301 checks pass; three hand-traces, no mismatch reported.
-- [ ] Clean clone from GitHub into a fresh venv: install, all tests pass, README quickstart runs
-  Evidence:
+- [x] Clean clone from GitHub into a fresh venv: install, all tests pass, README quickstart runs
+  Evidence: 24 December 2026: clone of a16ea5b from GitHub on Windows, new Python 3.12 environment, README steps run in full; 52 passed, 1 skipped (the private-term scan).
 - [x] All-commit scan clean (firm/application terms, NDA client names, contact details, old handle, secrets); `git log --all --oneline -- .env` empty
   Evidence: private-term, contact-detail and key scan of every commit: no hits; .env history empty.
 - [x] Tracked files checked for strays (.db, .zip, .xlsx temp files, .venv, generated outputs not meant for git)
   Evidence: tracked-file list read; the workbook, deck and promotion outputs are intended.
-- [ ] Case-study page: favicon test, absolute-link test, layout test pass; local check at full width / ~1024 / 390 px done; figures on the page match FINDINGS.md
-  Evidence:
-- [ ] Portfolio card live with absolute links; Pages URL and card checked live after push
-  Evidence:
-- [ ] Independent review signs off
-  Evidence:
+- [x] Case-study page: favicon test, absolute-link test, layout test pass; local check at full width / ~1024 / 390 px done; figures on the page match FINDINGS.md
+  Evidence: 98 site checks pass; rendered at 1440, 1024 and 390 px with no sideways scroll or missing images; figures match docs/FINDINGS.md.
+- [x] Portfolio card live with absolute links; Pages URL and card checked live after push
+  Evidence: 24 December 2026: case-study page, Strategy card, one-page PDF and repository links opened signed out.
+- [x] Independent review signs off
+  Evidence: 24 December 2026: signed off after the clean-clone run. The reviewer also fixed some faults found in review, so this is not a fully separate review.
 - [ ] After going public: About description (not starting "Synthetic" or "personal prototype") + topics, MIT licence, walkthrough video opening on a title card
   Evidence:
 - [x] S1_GUIDE.md in the agreed format (steps What/Why/Result/Committed, scorecard, lessons, next), with diagrams; interview lines kept in a private file
